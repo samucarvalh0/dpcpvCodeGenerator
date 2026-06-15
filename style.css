@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    background: #000066;
+    color: #fff;
+    font-family: Segoe UI, sans-serif
+}
+
+header img{
+    width: 360px;
+    display: block;
+    margin-bottom: 10px
+}
+
+.app {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px
+}
+
+.card {
+    background: #0000FF;
+    padding: 20px;
+    border-radius: 15px
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px
+}
+
+input,
+select,
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    box-sizing: border-box
+}
+
+.actions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 10px
+}
+
+#preview {
+    margin-top: 20px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center
+}

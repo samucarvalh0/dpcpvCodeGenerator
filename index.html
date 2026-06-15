@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width,initial-scale=1'>
+    <title>DigitalPrintCPV Code Generator</title>
+    <link rel='stylesheet' href='style.css'>
+    <script src='https://unpkg.com/qr-code-styling/lib/qr-code-styling.js'></script>
+</head>
+
+<body>
+    <div class='app'>
+        <header>
+            <img src='./img/logo.png' alt='Logo DigitalPrintCPV'>
+            <h1>Gerador de Qr Codes</h1>
+        </header>
+        <div class='card'><input id='data' placeholder='URL ou texto'>
+            <div class='grid'>
+                <div>
+                    <label>Cor QR</label><input type='color' id='dotColor' value='#000000'>
+                </div>
+                <div>
+                    <label>Fundo</label><input type='color' id='bgColor' value='#ffffff'>
+                </div>
+                <div>
+                    <label>Formato</label><select id='dotType'>
+                        <option value='square'>Square</option>
+                        <option value='rounded'>Rounded</option>
+                        <option value='extra-rounded'>Extra Rounded</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Densidade do QR</label>
+                    <select id="density">
+                        <option value="0">Automática</option>
+                        <option value="1">Baixa (menos pontos)</option>
+                        <option value="2">Média</option>
+                        <option value="3">Alta</option>
+                    </select>
+                </div>
+            </div>
+            <input type='file' id='logo'>
+            <div class='actions'>
+                <button onclick='generateQR()'>Gerar</button><button onclick='downloadPNG()'>Download</button>
+            </div>
+        </div>
+        <div id='preview'></div>
+    </div>
+    <script src='script.js'></script>
+</body>
+
+</html>
